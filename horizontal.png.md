@@ -1,0 +1,1 @@
+![](https://independenthorrorsociety.com/wp-content/uploads/2020/08/Logo-e1596701453827.jpg)
